@@ -1,96 +1,104 @@
 # Programming Fundamentals CSCI 1436
 ## Programming Fundamentals I
 
-Lab Assignment #2
-
-Mass Energy
+Lab Assignment #3
 
 Due date: The evening BEFORE next lab, at 11:59 pm
-
-Purpose: A team of physicists need you to prepare a program to calculate the energy contained within some body of mass. You will be using Einstein’s famous equation E = mc2 to accomplish this task. This program will emphasize the following concepts:
-
-* Declaring and using variables
-* Declaring and using constants
-* Reading user input
-* Performing numeric operations
-* String concatenation to format output
-
-### Try Me: In-Class 2 Example
-
-To prepare for performing these physics calculations, consider a simpler case: a force is calculated as mass multiplied by acceleration. Write a program that accepts user input for both the mass and the acceleration of an object and then calculate the force being applied to that object. Display the result to the user. The program flow might look like the following: 
-
-```java
-Please enter the mass of the object (kg): 10 
-Please enter the acceleration of the object (m/s^2): 5 
-The force being applied to the object is 50 N. 
-```
-Let's do a quick warm-up together before starting the main lab. Follow along as I demonstrate each step. We'll build the code together and see how it works in real time.
-
-- In the Java 'InClass2_FirstName_LastName.java`, make your name is in the filename and class header.
-- Make sure to import and declare a Scanner for user input.
-- Declare three variables: one for mass, one for acceleration, and one for force.
-- Print a statement asking the user to enter the mass, then assign their input to the mass variable using input.nextDouble().
-- Repeat the process for acceleration: print a prompt and assign the input to the acceleration variable.
-- Calculate the force by multiplying mass and acceleration.
-- Print the result in a clear sentence showing the force applied to the object.
-
 
 ## Lab Assignment Instructions
 
 ### Task Overview
-For this lab only, the Java file is already created for you, named `Lab2_FirstName_LastName.java`. Replace FirstName and LastName with your actual name, and do the same in the class header on Line 9. **Note:** In future labs, you will be responsible for creating the `.java` file yourself, including writing the correct class and method headers. This is an important skill for building your own programs from scratch.
+For this lab only, the Java file is already created for you, named `InClass3_FirstName_LastName.java`. Replace FirstName and LastName with your actual name, and do the same in the class header on Line 9. **Note:** In future labs, you will be responsible for creating the `.java` file yourself, including writing the correct class and method headers. This is an important skill for building your own programs from scratch.
 
-**Example:** If your name is John Smith, create `Lab2_John_Smith.java`
+**Example:** If your name is John Smith, create `InClass3_John_Smith.java`
 
-### Step-by-Step Instructions for Lab2_FirstName_LastName.java
+## In-Class/Lab 3 Instructions
 
+### Purpose
+A real estate agent wants to track the value of homes over a period of time. Tracking these values will require calculating the compound interest of the initial value of those homes. This program will emphasize the following concepts:
 
-#### Step 1: Open Your Java File
-The file `Lab2_FirstName_LastName.java` is already created for you. Make sure to update the filename and class name with your actual first and last name.
+- Using numeric data types and operations
+- Using the Math class’s pow method
 
-#### Step 2: Add File Header and Class Structure
-Add header comments at the top of your file with your name, today's date, and a brief purpose statement. Confirm the class name matches your filename.
+---
 
-#### Step 3: Import and Declare Scanner
-At the top of your file, import the Scanner class. In your `main` method, declare a Scanner called `input` to accept input from the keyboard.
+### In-Class 3: Math.pow() Example
+A major component of this program is the use of the pow method in calculating compound interest. To better understand how exponentiation works in Java, let’s consider another program that relies on this method. This program will request the length of the side of a cube as user input and calculate both the volume and surface area of that cube.
 
-#### Step 4: Declare Constant and Variables
-Declare a constant of type double called `SPEED_OF_LIGHT` and initialize it to 300000 (the speed of light in km/s). Use the keyword `final`. Then, declare two variables of type double called `mass` and `energy`.
+**Note:** In programming, the carat symbol (`^`) is often used in math as a shorthand for "to the power of" (for example, `side^3` means "side cubed" when reading). However, in Java, the `^` operator does NOT perform exponentiation—it is actually the bitwise XOR operator. To calculate powers, you must use `Math.pow`. For example, `Math.pow(side, 3)` calculates the cube of the side, and `Math.pow(side, 2)` calculates the square.
 
-#### Step 5: Request User Input
-Prompt the user to input a mass in kg. Use the Scanner to assign the user's input to the `mass` variable.
-
-#### Step 6: Calculate Energy
-Calculate the energy using the formula `E = mc^2`, where `m` is mass and `c` is the speed of light. Assign the result to the `energy` variable.
-
-#### Step 7: Display the Result
-Print the result to the console, using string concatenation to combine a statement about the result with the value of `energy`. The resulting unit is megaJoules (MJ).
-
-#### Step 8: Add Comments
-Add comments in your code describing what each part does and why you wrote it that way.
-
-## Running Your Program
-
-### Method 1: Using the Terminal
-1. Open the terminal in your codespace (Terminal → New Terminal)
-2. Compile your program:
-   ```bash
-   javac Lab2_YourFirstName_YourLastName.java
-   ```
-3. Run your program:
-   ```bash
-   java Lab2_YourFirstName_YourLastName
-   ```
-## Testing Your Program
+This cube example will help you practice using `Math.pow` before applying it to compound interest calculations.
 
 
-### What Should Happen
-When you run your program, you should see a prompt asking for the mass of the object in kg. After entering a value, the program should display the calculated energy in megaJoules (MJ) using scientific notation. For example:
+**Instructions:**
+For the In-Class activity, write a short Java program that uses `Math.pow(a, b)` to calculate values based on user input. Focus on practicing how to use this method for different calculations.
 
-   Please enter the mass of the object (kg): 100
-   The energy of the object is 9.0E12 MJ.
+**Example program flow:**
 
-If you see a result like this, your program is working correctly!
+```
+Please enter the length of the side of the cube: 5
+The volume of the cube is 125
+The surface area of the cube is 150
+```
+
+---
+
+### Lab 3: Compound Interest Calculation
+
+**Task:**
+Create a new Java project titled either `CompoundInterest_FirstName_LastName` or `Lab3_FirstName_LastName`. You must include comments describing key parts of this program.
+
+**Requirements:**
+- Prepare your application to write statements in the `main` method.
+- Import and declare a Scanner to accept input from the keyboard.
+- Declare the following four variables:
+   - A variable of type `double` for the initial value of the home
+   - A variable of type `int` for the number of elapsed years
+   - A variable of type `double` for the interest rate
+   - A variable of type `double` for the final value of the home
+- Prompt the user to input the initial value of the home and assign it using Scanner.
+- Prompt the user to input the number of elapsed years and assign it using Scanner.
+- Prompt the user to input the interest rate and assign it using Scanner.
+   - **Hint:** If the double data type uses `nextDouble`, what would the int data type use?
+- Convert the interest rate from a percentage to a decimal (e.g., 6% = 0.06).
+- Calculate the final value of the home using the formula for compound interest:
+
+   `A = P * (1 + r)^t`
+
+   Where:
+   - `P` = initial value
+   - `t` = number of elapsed years
+   - `r` = interest rate (as a decimal)
+   - `A` = final value
+
+   - **Order of operations:** Addition first, then power, then multiplication.
+- Display a message that includes the final value to the user.
+
+**Example program flow:**
+
+```
+Please enter the initial value of the home: 200000
+Please enter the number of elapsed years: 25
+Please enter the interest rate: 6
+The final value of the home is: 858488.46
+```
+
+---
+
+### Criteria
+- Comments describing this program (5 points)
+- Importing and declaring the Scanner (10 points)
+- Each of the four variable declarations (12 points total)
+- Each request for the user’s inputs (24 points total)
+- Converting the percentage to a decimal (3 points)
+- Calculation for the final value of the home (30 points)
+- Output of the final value (16 points)
+
+---
+
+### Screenshots
+Please upload at least one screenshot of your console output. You can use the example input to show the correct corresponding output, or use your own input.
+
 
 ### Troubleshooting Common Issues
 - **Compilation errors:** Make sure you imported Scanner, declared all variables, and used the correct syntax (including semicolons).
@@ -100,33 +108,20 @@ If you see a result like this, your program is working correctly!
 - **Typos:** Double-check spelling, capitalization, and punctuation.
 
 ## Commit Your Changes
-1. Use VS Code's Source Control panel:
+### Step 1. Use VS Code's Source Control panel:
    - Click the Source Control icon in the left sidebar
    - Type a commit message describing your changes
    - Click "Commit" then "Sync Changes" to push your code
 
-### Step 3: Verify Submission
+### Step 2: Verify Submission
 After pushing your changes, visit your assignment repository on GitHub Classroom. Confirm that your latest code and commit message appear, and that your files are named correctly. Check the "Actions" tab to see if your code passed the autograding tests.
 
-### Step 4: Submit to Blackboard Assignment
+### Step 3: Submit to Blackboard Assignment
 Once you have verified your submission on GitHub Classroom, copy the URL of your assignment repository and submit this GitHub repository link to Blackboard as confirmation that you are DONE.
 
-## Grading Criteria
-
-**Lab2.java (100 points total):**
-Criteria: Make sure you have the following in your program:
-
-- Comments describing this program (10 points)
-- Importing and declaring the Scanner (15 points)
-- Declaring the constant for the speed of light (10 points)
-- Declaring the two variables for mass and energy (10 points)
-- Requesting the user’s input (10 points)
-- Calculating the energy (25 points)
-- Displaying the result (20 points)
-
-**InClass2.java (Participation points):**
+**InClass3.java (Participation points):**
 Full credit is awarded for completing and submitting the in-class exercise, regardless of output or minor errors.
 
-**Remember:** This is your second programming assignment! Take your time, ask questions, and don't worry if it takes a few tries to get everything working. The goal is to learn the process and get comfortable with the tools you'll be using throughout the course.
+**Keep going!** By Lab 3, you’re building real confidence with programming logic and problem-solving. You’ve got the fundamentals down, so trust your skills and keep practicing. If you run into challenges, ask questions—each step brings you closer to mastering these tools for the rest of the course.
 
-**Important:** Do NOT edit or tamper with any test files (such as Lab2Test.java or InClass2Test.java). These files are used for autograding and checking your work. In future labs, if test files appear to be modified, you may be contacted to verify the integrity of your submission.
+**Important:** Do NOT edit or tamper with any test files (such as Lab3Test.java or InClass3Test.java). These files are used for autograding and checking your work. In future labs, if test files appear to be modified, you may be contacted to verify the integrity of your submission.
