@@ -8,7 +8,7 @@ Due date: The evening BEFORE next lab, at 11:59 pm
 ## Lab Assignment Instructions
 
 ### Task Overview
-For this lab only, the Java file is already created for you, named `InClass3_FirstName_LastName.java`. Replace FirstName and LastName with your actual name, and do the same in the class header on Line 9. **Note:** In future labs, you will be responsible for creating the `.java` file yourself, including writing the correct class and method headers. This is an important skill for building your own programs from scratch.
+For this lab only, the Java file is already created for you, named `InClass3_FirstName_LastName.java`. Replace FirstName and LastName with your actual name, and do the same in the class header on Line 10. **Note:** In future labs, you will be responsible for creating the `.java` file yourself, including writing the correct class and method headers. This is an important skill for building your own programs from scratch.
 
 **Example:** If your name is John Smith, create `InClass3_John_Smith.java`
 
@@ -101,11 +101,11 @@ Please upload at least one screenshot of your console output. You can use the ex
 
 
 ### Troubleshooting Common Issues
-- **Compilation errors:** Make sure you imported Scanner, declared all variables, and used the correct syntax (including semicolons).
-- **No output or missing prompt:** Confirm you used `System.out.print()` or `System.out.println()` for both the prompt and the result.
-- **Incorrect calculation:** Double-check your formula for energy and that you used the correct variable names.
-- **Wrong filename/class name:** Both should use your actual first and last name, and match each other.
-- **Typos:** Double-check spelling, capitalization, and punctuation.
+- **Compilation errors:** For this lab, ensure you have `import java.util.Scanner;` at the top, all variables (like initial value, years, interest rate, and final value) are declared, and every statement ends with a semicolon. Check for missing curly braces in your `main` method.
+- **No output or missing prompt:** Make sure you use `System.out.print()` or `System.out.println()` for every user prompt and result. If nothing appears, confirm your code is inside the `main` method and not commented out.
+- **Incorrect calculation:** For the compound interest, use `A = P * Math.pow(1 + r, t)` and convert the interest rate to a decimal (e.g., 6% becomes 0.06). Double-check variable names and order of operations.
+- **Wrong filename/class name:** Your file and class should be named exactly as instructed (e.g., `Lab3_FirstName_LastName.java`), using your real name. The class name inside the file must match the filename.
+- **Typos:** Carefully check for spelling, capitalization, and punctuation errors, especially in variable names and method calls like `Scanner` and `System.out.println`.
 
 ## Commit Your Changes
 ### Step 1. Use VS Code's Source Control panel:
